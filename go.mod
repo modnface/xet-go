@@ -9,7 +9,7 @@ require (
 	github.com/aws/smithy-go v1.27.7
 	github.com/jackc/pgx/v5 v5.10.0
 	github.com/jmwoliver/blake3 v0.0.0-20260801225300-b11c1cdefad3
-	github.com/klauspost/compress v1.18.7
+	github.com/klauspost/compress v1.20.2
 	github.com/pierrec/lz4/v4 v4.1.27
 	golang.org/x/sys v0.44.0
 	golang.org/x/text v0.40.0
